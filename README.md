@@ -10,6 +10,8 @@ your terminal.
 Ships as a single static binary. No runtime, no dependencies, no install step
 beyond dropping the file on your PATH.
 
+![bolt-navi fuzzy search palette listing Bolt plans](media/1.jpeg)
+
 ---
 
 ## Features
